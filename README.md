@@ -1,7 +1,7 @@
 🩺 Diabetes Prediction using SVM:-
 
 This project uses a Support Vector Machine (SVM) model to predict whether a person is diabetic based on medical diagnostic data.
-It demonstrates a complete machine learning workflow — from data preprocessing to model evaluation — using Python and Jupyter Notebook.
+It demonstrates a complete machine learning workflow from data preprocessing to model evaluation using Python and Jupyter Notebook.
 
 📘 Project Overview:-
 
@@ -29,9 +29,9 @@ Jupyter Notebook
 
 📂 Files:-
 
-Diabetes Prediction - Using SVM.ipynb — main notebook
+Diabetes Prediction  Using SVM.ipynb ,main notebook
 
-README.md — project documentation
+README.md ,project documentation
 
 ⚙️ How to Run:-
 
